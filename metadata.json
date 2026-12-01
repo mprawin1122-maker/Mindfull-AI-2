@@ -1,0 +1,6 @@
+{
+  "name": "PIXORA — Personalized Photo Studio",
+  "description": "Your Photos. Your Choices. Your Memories. Interactive custom photo studio, personalized frames, Polaroid prints, albums, calendars, and bespoke photo gifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
